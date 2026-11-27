@@ -1,0 +1,23 @@
+[
+  {"question": "why do we need to split documents before embedding them?", "expected": [{"source": "corpus/01-chunking.md", "contains": "## Why chunk at all"}]},
+  {"question": "how big should each piece of a document be?", "expected": [{"source": "corpus/01-chunking.md", "contains": "## Chunk size"}]},
+  {"question": "what is the point of repeating text between neighbouring chunks?", "expected": [{"source": "corpus/01-chunking.md", "contains": "## Chunk overlap"}]},
+  {"question": "how does recursive character splitting work?", "expected": [{"source": "corpus/01-chunking.md", "contains": "## Recursive character splitting"}]},
+  {"question": "what is semantic chunking?", "expected": [{"source": "corpus/01-chunking.md", "contains": "## Advanced strategies"}]},
+  {"question": "how is similarity between two vectors measured?", "expected": [{"source": "corpus/02-embeddings.md", "contains": "## Similarity"}]},
+  {"question": "should queries and documents be embedded differently?", "expected": [{"source": "corpus/02-embeddings.md", "contains": "## Document and query asymmetry"}]},
+  {"question": "what happens if I switch to a different embedding model?", "expected": [{"source": "corpus/02-embeddings.md", "contains": "## The re-indexing rule"}]},
+  {"question": "will embedding the same text twice give the same vector?", "expected": [{"source": "corpus/02-embeddings.md", "contains": "## Determinism"}]},
+  {"question": "why does vector search fail on product codes and error identifiers?", "expected": [{"source": "corpus/02-embeddings.md", "contains": "## Dense versus sparse"}, {"source": "corpus/03-retrieval.md", "contains": "## BM25 and keyword retrieval"}]},
+  {"question": "BM25", "expected": [{"source": "corpus/03-retrieval.md", "contains": "## BM25 and keyword retrieval"}]},
+  {"question": "how do you merge results from keyword and vector search?", "expected": [{"source": "corpus/03-retrieval.md", "contains": "## Hybrid search"}]},
+  {"question": "what is a cross-encoder used for?", "expected": [{"source": "corpus/03-retrieval.md", "contains": "## Reranking"}]},
+  {"question": "what is HyDE?", "expected": [{"source": "corpus/03-retrieval.md", "contains": "## Query transformation"}]},
+  {"question": "how do I stop the model from making things up that are not in the documents?", "expected": [{"source": "corpus/04-generation.md", "contains": "## The grounding instruction"}]},
+  {"question": "how should the model cite its sources?", "expected": [{"source": "corpus/04-generation.md", "contains": "## Citations"}]},
+  {"question": "how many chunks should go into the prompt?", "expected": [{"source": "corpus/04-generation.md", "contains": "## Context budget"}]},
+  {"question": "how many questions should a golden evaluation set have?", "expected": [{"source": "corpus/05-evaluation-and-ops.md", "contains": "## Why measurement comes first"}]},
+  {"question": "what is mean reciprocal rank?", "expected": [{"source": "corpus/05-evaluation-and-ops.md", "contains": "## Two failure surfaces"}]},
+  {"question": "what is a semantic cache?", "expected": [{"source": "corpus/05-evaluation-and-ops.md", "contains": "## Caching"}]},
+  {"question": "can documents contain prompt injection attacks?", "expected": [{"source": "corpus/05-evaluation-and-ops.md", "contains": "## Security"}]}
+]
