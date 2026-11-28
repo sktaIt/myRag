@@ -2,3 +2,4 @@ pypdf
 sentence-transformers
 chromadb
 pytest
+ranx

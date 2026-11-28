@@ -11,6 +11,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ragLogger import ragLogger
 from retriever import retriever
 
+SEARCH_COUNT = 10
+
 GOLDEN_SET = json.load(open(os.path.join(ROOT, "tests", "goldenSet.json"), encoding="utf-8"))
 
 
@@ -25,4 +27,11 @@ def rag():
 
 @pytest.fixture(scope="session")
 def results(rag):
-    return {case["question"]: rag.retrieve(case["question"]) for case in GOLDEN_SET}
+    allResults = {}
+    for case in GOLDEN_SET:
+        question = case["question"]
+        stages = rag.retrieve(question)
+        stages["vector"] = rag.db.search(rag.embedder.embedQuery(question), SEARCH_COUNT)
+        stages["keyword"] = rag.keywordSearch.search(question, SEARCH_COUNT)
+        allResults[question] = stages
+    return allResults
