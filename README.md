@@ -14,4 +14,6 @@ AI token cost per question:
  - before: $0 (no AI calls per question)
  - after: about $0.007 (about 170 input + 320 output tokens, measured on one question)
 
-The code used to reach these benchmark results and this cost is private.
+> [!IMPORTANT]
+> ### The code used to reach these benchmark results and this cost is private.
+> **If you want the code, DM me.**
